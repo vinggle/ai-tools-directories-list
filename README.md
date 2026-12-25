@@ -42,6 +42,7 @@ We welcome community contributions! If you run or know an AI directory that shou
 | SaaS AI Tools | [saasaitools.com](https://saasaitools.com) | SaaS & B2B Tools | Dedicated platform listing enterprise and consumer software powered by AI. |
 | StartupBase | [startupbase.io](https://startupbase.io) | Startup Community | Platform for discovering early-stage founders, startup products, and tech launches. |
 | There's An AI For That | [theresanaiforthat.com](https://theresanaiforthat.com) | Comprehensive Directory | High-volume directory categorizing AI tools for virtually any task or workflow. |
+| TiorAI | [tiorai.com](https://tiorai.com/) | AI Tools & Comparisons | English-language AI tools directory with side-by-side comparisons, prompts and a glossary. Submitting a tool requires an account and editorial review. |
 | Toolify.ai | [toolify.ai](https://toolify.ai) | Global AI Index | High-traffic directory analyzing web visits and ranking AI services. |
 | ToolWorthy | [toolworthy.ai](https://www.toolworthy.ai/) | AI Tools Directory | AI tools directory with maintained profiles, alternatives, and category rankings. Vendor submission is one-time paid: Fast Listing $49 or Verified Listing $99. |
 | Toolpilot | [toolpilot.ai](https://toolpilot.ai) | AI Review Hub | Interactive platform providing user reviews, rankings, and workflow tips. |
