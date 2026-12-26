@@ -31,6 +31,7 @@ We welcome community contributions! If you run or know an AI directory that shou
 | AI Tools Radar | [aitoolsradar.com](https://aitoolsradar.com/) | Multilingual AI Discovery | Discover and compare AI tools, models, agent skills, and prompts, with industry news and newsletters. |
 | AI Valley | [aivalley.ai](https://aivalley.ai) | Daily AI Tools | Daily updated repository of AI platforms, prompt tools, and startup launches. |
 | AlternativeTo | [alternativeto.net](https://alternativeto.net) | Software Alternatives | Crowdsourced platform highlighting software alternatives and AI tools. |
+| Awesome AI Startups | [github.com/nowork-studio/awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) | Indie AI Startups | Open-source GitHub directory of indie-built AI startups with free pull request submissions. |
 | BetaList | [betalist.com](https://betalist.com) | Early-Stage Startups | Discovery engine for newly launched internet startups and beta software. |
 | Dang.ai | [dang.ai](https://dang.ai) | Top AI Tools | Clean catalog showcasing top artificial intelligence software and web utilities. |
 | Easy With AI | [easywithai.com](https://easywithai.com) | AI Navigation | Practical directory organized by use-cases, workflows, and everyday tasks. |
