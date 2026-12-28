@@ -37,6 +37,7 @@ We welcome community contributions! If you run or know an AI directory that shou
 | FindMyAITool | [findmyaitool.com](https://findmyaitool.com) | AI Finder | Categorized platform allowing makers to showcase tools and gain initial traction. |
 | Futurepedia | [futurepedia.io](https://futurepedia.io) | AI Ecosystem | Major platform tracking, indexing, and categorizing verified AI software. |
 | FutureTools | [futuretools.io](https://futuretools.io) | Curated AI Tools | Well-known directory curating the most useful AI tools across industries. |
+| GoatHub 58q8 | [58q8.com/scenes](https://www.58q8.com/scenes?utm_source=vinggle-directories-list&utm_medium=referral&utm_campaign=batch1) | AI Tool Selection & Workflow Scenes | Chinese AI tool selection platform with field-by-field verified facts (30 tools deeply verified, 10 usable directly from China), 24 workflow scene packs and 16-dimension no-score comparisons; free, no signup. |
 | Insidr AI | [insidr.ai](https://insidr.ai) | Business Productivity | Resource hub reviewing modern AI solutions for digital creators and businesses. |
 | Product Hunt | [producthunt.com](https://producthunt.com) | Tech Product Launches | Leading global launchpad for new technology, software, and AI startups. |
 | Public Prompts | [publicprompts.art](https://www.publicprompts.art/) | Curated AI Tools & Resources | Free browsing of AI tools, prompts and models. Owner submissions: US$19.99 once plus tax before editorial review; accepted listings within two days of payment, rejection refunds, nofollow links. |
