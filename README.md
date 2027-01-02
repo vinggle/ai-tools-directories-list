@@ -40,6 +40,7 @@ We welcome community contributions! If you run or know an AI directory that shou
 | Insidr AI | [insidr.ai](https://insidr.ai) | Business Productivity | Resource hub reviewing modern AI solutions for digital creators and businesses. |
 | Product Hunt | [producthunt.com](https://producthunt.com) | Tech Product Launches | Leading global launchpad for new technology, software, and AI startups. |
 | Public Prompts | [publicprompts.art](https://www.publicprompts.art/) | Curated AI Tools & Resources | Free browsing of AI tools, prompts and models. Owner submissions: US$19.99 once plus tax before editorial review; accepted listings within two days of payment, rejection refunds, nofollow links. |
+| RankInPublic | [rankinpublic.xyz](https://rankinpublic.xyz) | SaaS & AI Product Launches | Curated DR 55 SaaS and AI product launch directory with free instant listings, a keyless submission API, and a zero-auth remote MCP server. |
 | SaaS AI Tools | [saasaitools.com](https://saasaitools.com) | SaaS & B2B Tools | Dedicated platform listing enterprise and consumer software powered by AI. |
 | StartupBase | [startupbase.io](https://startupbase.io) | Startup Community | Platform for discovering early-stage founders, startup products, and tech launches. |
 | There's An AI For That | [theresanaiforthat.com](https://theresanaiforthat.com) | Comprehensive Directory | High-volume directory categorizing AI tools for virtually any task or workflow. |
